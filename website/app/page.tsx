@@ -1,6 +1,7 @@
 import { SiteFrame } from "../components/SiteChrome";
 import { PurchaseButton } from "../components/PurchaseButton";
 import { microsoftStoreUrl } from "../lib/store";
+import { HomeStructuredData } from "../components/StructuredData";
 
 export default function HomePage() {
   const checkoutUrl = process.env.CREEM_CHECKOUT_URL || "https://www.creem.io/payment/prod_6z7buEm087gA7b7rLpO94B";
@@ -8,6 +9,7 @@ export default function HomePage() {
 
   return (
     <SiteFrame home>
+      <HomeStructuredData />
       <main>
         <section className="hero wrap" data-reveal>
           <div className="hero-copy">
